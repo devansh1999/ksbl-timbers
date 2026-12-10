@@ -325,3 +325,20 @@ footer a:hover{color:var(--brass)}
 }
 .prose a,.faq-list a{color:var(--moss);text-underline-offset:3px}
 .prose a:hover,.faq-list a:hover{color:var(--brass)}
+
+.page-map{min-height:340px;margin-top:44px;text-align:left}
+.page-hero.short{min-height:56vh;min-height:56svh}
+.article{max-width:780px;margin:0 auto}
+.article h2{font-size:clamp(1.8rem,3.4vw,2.5rem);margin-top:52px}
+.article h3{font-size:1.45rem;margin-top:30px}
+.article .table-wrap{margin-top:24px}
+.article .tip{border-left:3px solid var(--brass);background:var(--cream);padding:18px 22px;margin-top:26px;color:var(--ink)}
+.article .meta{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.guide-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:40px}
+.guide-list a{background:var(--surface);padding:32px 28px;text-decoration:none;color:inherit;display:block;transition:background .3s}
+.guide-list a:hover{background:var(--cream)}
+.guide-list small{font-size:.66rem;letter-spacing:.24em;text-transform:uppercase;color:var(--brass)}
+.guide-list h3{font-size:1.6rem;margin-top:8px}
+.guide-list p{color:var(--muted);font-size:.93rem;margin-top:8px}
+@media (max-width:720px){.guide-list{grid-template-columns:1fr}.page-map{min-height:280px}}
+@media (max-width:720px){.article .table-wrap table{min-width:0;font-size:.86rem}.article .table-wrap th,.article .table-wrap td{padding:12px 10px}}
