@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://devansh1999.github.io/ksbl-timbers/sitemap.xml
+Sitemap: https://ksbltimbers.in/sitemap.xml
