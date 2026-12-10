@@ -342,3 +342,16 @@ footer a:hover{color:var(--brass)}
 .guide-list p{color:var(--muted);font-size:.93rem;margin-top:8px}
 @media (max-width:720px){.guide-list{grid-template-columns:1fr}.page-map{min-height:280px}}
 @media (max-width:720px){.article .table-wrap table{min-width:0;font-size:.86rem}.article .table-wrap th,.article .table-wrap td{padding:12px 10px}}
+
+/* ===== mobile overlap fixes ===== */
+.article{padding:0 16px}
+@media (min-width:700px){.article{padding:0 32px}}
+.tile::before{background:linear-gradient(180deg,rgba(10,22,15,.05) 20%,rgba(10,22,15,.55) 55%,rgba(10,22,15,.93))}
+.tile .cap small{text-shadow:0 1px 6px rgba(0,0,0,.6)}
+.float-wa{transition:transform .35s ease,opacity .35s ease}
+.float-wa.away{transform:translateY(90px);opacity:0;pointer-events:none}
+@media (max-width:720px){
+  .float-wa{width:48px;height:48px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom))}
+  .float-wa svg{width:24px;height:24px}
+  footer{padding-bottom:84px}
+}

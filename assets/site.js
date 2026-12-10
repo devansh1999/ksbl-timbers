@@ -46,3 +46,20 @@ if (imgs.length) {
   lis.forEach(function(li){ io2.observe(li); });
 }
 })();
+// WhatsApp button: tuck away while scrolling down, and near sections that already have WhatsApp/contact buttons
+(function(){
+  var wa = document.querySelector('.float-wa'); if (!wa) return;
+  var lastY = scrollY, idle, down = false, seen = new Set();
+  function update(){ wa.classList.toggle('away', seen.size > 0 || down); }
+  var obs = new IntersectionObserver(function(es){
+    es.forEach(function(e){ if (e.isIntersecting) seen.add(e.target); else seen.delete(e.target); });
+    update();
+  }, {threshold:0.05});
+  document.querySelectorAll('#contact, .cta-band, footer').forEach(function(z){ obs.observe(z); });
+  addEventListener('scroll', function(){
+    var y = scrollY;
+    if (y > lastY + 2 && y > 200) down = true; else if (y < lastY - 2) down = false;
+    lastY = y; update();
+    clearTimeout(idle); idle = setTimeout(function(){ down = false; update(); }, 900);
+  }, {passive:true});
+})();
