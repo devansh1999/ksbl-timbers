@@ -355,3 +355,7 @@ footer a:hover{color:var(--brass)}
   .float-wa svg{width:24px;height:24px}
   footer{padding-bottom:84px}
 }
+.btn-review{background:#fff;color:#1f1f1f;border:1px solid rgba(0,0,0,.12)}
+.btn-review svg{color:#f4b400}
+.btn-review:hover{background:#f6f3ea}
+@media (max-width:720px){.contact .btns .btn,.cta-band .btns .btn{flex:1 1 100%;justify-content:center}}
