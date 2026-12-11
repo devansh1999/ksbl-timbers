@@ -380,3 +380,7 @@ footer a:hover{color:var(--brass)}
   .table-wrap th{font-size:.6rem;letter-spacing:.12em}
   .facts td{font-size:.84rem;padding:11px 10px}
 }
+@media (max-width:520px){
+  .table-wrap.wide th,.table-wrap.wide td{padding:9px 5px;font-size:.74rem}
+  .table-wrap.wide th{font-size:.56rem;letter-spacing:.04em}
+}
